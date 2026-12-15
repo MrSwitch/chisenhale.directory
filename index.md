@@ -17,7 +17,7 @@ Want to be featured? Get in touch at {% obfuscate"chisenhalelbb@gmail.com" %}
 <a href="{{ item.url }}" data-slug="{{ item.fileSlug }}">
 <article>
     <img src="{{item.data.heroImg}}" alt=""/>
-    <h1>{{ item.data.title }}</h1> 
+    <h1>{{ item.data.title }}{% if item.data.offer %} <span aria-label="Special offer"{% if item.data.offerEndDate %} data-offer-end-date="{{ item.data.offerEndDate | date: '%Y-%m-%d', 'UTC' }}" hidden{% endif %}>✨️</span>{% endif %}</h1>
     {% if item.data.strapline %}<p>{{ item.data.strapline }}</p> {% endif %}
 </article>
 </a>

@@ -39,6 +39,19 @@ my-great-company      // ❌ doesn't end in `.md`
 my-great-company.md   // ✅ Perfect!
 ```
 
+## Sponsor offers
+
+Add `offer` text to a sponsor's front matter to show a special offer on its page
+and mark it in sponsor lists. Optionally add `offerEndDate` in `YYYY-MM-DD`
+format; the offer remains visible through that date in London and is hidden
+afterwards. Without an end date, the offer remains visible until removed.
+Dated offers require JavaScript to display.
+
+```yaml
+offer: "Save 20% on your first appointment."
+offerEndDate: 2026-12-24
+```
+
 ## Linking to assets
 
 You can upload media (images, videos, etc..) in the `/assets` directory. And reference it in your document with what's called an absolute path, i.e. starts with `/assets/my-logo.png`. Make sure any files you put in there are small.
