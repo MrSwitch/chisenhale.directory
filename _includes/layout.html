@@ -93,7 +93,7 @@
 
     <main>
       {% if offer %}
-      <div{% if offerEndDate %} data-offer-end-date="{{ offerEndDate | date: '%Y-%m-%d', 'UTC' }}" hidden{% endif %}>
+      <div class="specialOffer"{% if offerEndDate %} data-offer-end-date="{{ offerEndDate | date: '%Y-%m-%d', 'UTC' }}" hidden{% endif %}>
         <h2>Special offer ✨️</h2>
         <p>{{ offer | escape }}</p>
       </div>
