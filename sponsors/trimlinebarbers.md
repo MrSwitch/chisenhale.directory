@@ -3,7 +3,7 @@ title: Trimline Barbers
 heroImg: /assets/trimline-barbers.jpeg
 strapline: Mobile Barbering with Purpose
 logoTitle: /assets/trimline-barbers-logo.jpg
-offer: "Save 20% off your first appointment: men's haircut £20, haircut and beard £28, children's haircut £20, father and son £34.40, or father and two sons £48.80. Valid until 24 December 2026. Quote XMAS20 when you book or message 07304 484244."
+offer: "Save 20% off your first appointment: men's haircut £20, haircut and beard £28, children's haircut £20, father and son £34.40, or father and two sons £48.80. Quote XMAS20 when you book or message 07304 484244."
 offerEndDate: 2026-12-24
 ---
 

@@ -298,6 +298,7 @@ main {
 .specialOffer {
   border: 2px solid currentColor;
   border-radius: 0.5rem;
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
   padding: 1rem 1.25rem;
   margin-bottom: 1.5rem;
 

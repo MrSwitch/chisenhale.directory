@@ -94,8 +94,9 @@
     <main>
       {% if offer %}
       <div class="specialOffer"{% if offerEndDate %} data-offer-end-date="{{ offerEndDate | date: '%Y-%m-%d', 'UTC' }}" hidden{% endif %}>
-        <h2>Special offer ✨️</h2>
+        <h2>Offer ✨️</h2>
         <p>{{ offer | escape }}</p>
+        {% if offerEndDate %}<p>Valid until <time datetime="{{ offerEndDate | date: '%Y-%m-%d', 'UTC' }}">{{ offerEndDate | date: '%-d %B %Y', 'UTC' }}</time></p>{% endif %}
       </div>
       {% endif %}
       {{ content }}
@@ -114,7 +115,7 @@
           <a href="{{ item.url }}" data-slug="{{ item.fileSlug }}">
             <img src="{{ item.data.heroImg }}" alt="" sizes="120px" eleventy:widths="240" />
             <div>
-              <strong>{{ item.data.title }}{% if item.data.offer %} <span aria-label="Special offer"{% if item.data.offerEndDate %} data-offer-end-date="{{ item.data.offerEndDate | date: '%Y-%m-%d', 'UTC' }}" hidden{% endif %}>✨️</span>{% endif %}</strong>
+              <strong>{{ item.data.title }}{% if item.data.offer %} <span aria-label="Offer"{% if item.data.offerEndDate %} data-offer-end-date="{{ item.data.offerEndDate | date: '%Y-%m-%d', 'UTC' }}" hidden{% endif %}>✨️</span>{% endif %}</strong>
               {% if item.data.strapline %}<br /><span>{{ item.data.strapline }}</span> {% endif %}
             </div>
           </a>
