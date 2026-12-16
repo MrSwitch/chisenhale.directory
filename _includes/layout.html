@@ -78,8 +78,8 @@
       {% endif %}
     </header>
 
+    {% if location %}
     <menu>
-      {% if location %}
       <li>
         <a
           target="_blank"
@@ -88,15 +88,14 @@
           >{{ location }}</a
         >
       </li>
-      {% endif %}
     </menu>
+    {% endif %}
 
     <main>
       {% if offer %}
-      <div class="specialOffer"{% if offerEndDate %} data-offer-end-date="{{ offerEndDate | date: '%Y-%m-%d', 'UTC' }}" hidden{% endif %}>
-        <h2>Offer ✨️</h2>
+      <div class="specialOffer" {% if offerEndDate %} data-offer-end-date="{{ offerEndDate | date: '%Y-%m-%d', 'UTC' }}" hidden{% endif %}>
+        <h3>Offer✨️{% if offerEndDate %}: Valid until <time datetime="{{ offerEndDate | date: '%Y-%m-%d', 'UTC' }}">{{ offerEndDate | date: '%-d %B %Y', 'UTC' }}</time>{% endif %}</h3>
         <p>{{ offer | escape }}</p>
-        {% if offerEndDate %}<p>Valid until <time datetime="{{ offerEndDate | date: '%Y-%m-%d', 'UTC' }}">{{ offerEndDate | date: '%-d %B %Y', 'UTC' }}</time></p>{% endif %}
       </div>
       {% endif %}
       {{ content }}
