@@ -3,6 +3,7 @@ title: Inner Hero coaching
 heroImg: /assets/inner-hero.webp
 strapline: Coaching for clarity, confidence and change
 logoTitle: /assets/inner-hero-logo.webp
+offer: "Chisenhale parents can enjoy one-to-one career, personal or leadership coaching for £65 per 60-minute session. Mention Chisenhale’s Little Black Book when you get in touch."
 
 ---
 

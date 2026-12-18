@@ -12,6 +12,25 @@ customElements.define(
   }
 );
 
+{
+  const updateOffers = () => {
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/London",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).formatToParts(new Date());
+    const date = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+    const today = `${date.year}-${date.month}-${date.day}`;
+    document.querySelectorAll("[data-offer-end-date]").forEach((offer) => {
+      const endDate = offer.dataset.offerEndDate;
+      offer.hidden = !/^\d{4}-\d{2}-\d{2}$/.test(endDate) || endDate < today;
+    });
+  };
+  updateOffers();
+  window.addEventListener("pageshow", updateOffers);
+}
+
 // Fade the hero image in once it has loaded, instead of letting it pop in
 // abruptly. If it's already cached (complete) it stays fully visible.
 {
