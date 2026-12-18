@@ -304,7 +304,7 @@ main {
   margin-top: 1.5rem - var(--padding);
   margin-bottom: 1.5rem;
 
-  > h2 {
+  > h3 {
     margin-top: 0;
   }
 
